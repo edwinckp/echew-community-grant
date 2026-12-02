@@ -4,6 +4,19 @@
 
 ---
 
+Imagine...
+
+Margaret — a senior who's afraid of AI but needs it most...
+George — a careless power user who doesn't know he's vulnerable...
+Priya — a busy nurse who thinks AI isn't for her...
+and, Joel — a young person who doesn't know where to start... 
+
+They don't need another lecture about technology. They need someone to sit beside them, show them the settings they can control, and help them see what is possible.
+
+That's Everyday Intelligence. And with the right partner, we can reach thousands more.
+
+---
+
 ## The Problem: Locked Out, Not Uninterested
 
 Melbourne's adults are standing at the edge of AI with no map and no guide. Not because they aren't interested — because of three barriers almost no program addresses:
@@ -18,7 +31,7 @@ The cost of this gap is real harm: **$2.18 billion lost to scams in 2025**, with
 
 Everyday Intelligence is a free, mobile-first program that teaches adults to use AI **safely and productively on the phones they already own**. No new devices. No subscriptions. No laptops. Delivered with full iOS/Android parity, on the tools people already use every day — starting with the most accessible of all: the free tier of Google Gemini.
 
-Every session is **2 hours of instructions + 2 hours of practical**, guided by a facilitator and assistant in a room of 10–16, on participants' own phones. Our senior-track curriculum:
+Every session is **4 hours (2 hours of instruction + 2 hours of hands-on practice)**, guided by a facilitator and assistant in a room of 10–16, on participants' own phones. Workshops run once per month to keep the founder's workload sustainable. Our senior-track curriculum:
 
 1. **Get comfortable with the most available tool** — Gemini's free tier, on the phone they already carry.
 2. **Set up permissions, privacy and data protections** — hands-on configuration on their device, before anything else.
@@ -38,11 +51,11 @@ All adults 18+ in Greater Melbourne, on three tracks **tailored to their technic
 
 We are not competing with existing programs — we are their next step. Be Connected and similar foundational programs teach device basics and stop there. Everyday Intelligence is the free Step 2: we assume you can turn your phone on, and teach what happens next — safe, productive, everyday AI.
 
-**Year 1 target: 36 workshops, 432 learner engagements, roughly 250–300 learners** — in the libraries, neighbourhood houses and U3A chapters Melburnians already trust.
+**Year 1 target: 12 workshops (one per month, ~156 learner engagements)** — in the libraries, neighbourhood houses and U3A chapters Melburnians already trust.
 
 ## How We Get There
 
-- **Pilot first, then prove, then scale.** Months 1–3: nine senior workshops through established community networks with existing daytime foot traffic and low-cost venue access. From Q3: steady state at three sessions a month, plus a YouTube privacy-walkthrough library that extends every workshop's reach long after the room clears.
+- **Pilot first, then prove, then scale.** Months 1–3: three senior workshops through established community networks with existing daytime foot traffic and low-cost venue access. From Q4: steady state at one session a month, plus a YouTube privacy-walkthrough library that extends every workshop's reach long after the room clears.
 - **Volunteers, led by professionals.** A capped founder workload keeps the program sustainable, and professional IT people co-conduct through corporate community-skills programs. **Canva Community Skills is a natural channel** — bringing members of the Canva community into the room as co-conductors, gaining hands-on AI teaching experience in the process.
 - **A privacy advisory that keeps protecting after the workshop ends.** A human-verified, advisory-only service — ACSC-grade email security, never auto-published, never pushing configurations to devices — that watches policy changes and tells participants in plain English what changed and what to do about it.
 
@@ -67,9 +80,5 @@ From Year 2, the program earns its way: paid SMB Safe-AI courses ($6k Y2 → $12
 - **A formal Month 6 decision gate** (green / yellow / red): if traction is there we scale; if capacity is strained we narrow; if momentum stalls we wind down cleanly and transfer the program and assets to a partner organisation. A funder's money never stalls quietly.
 
 ---
-
-Margaret, George, Priya and Joel don't need another lecture about technology. They need someone to sit beside them, show them the settings they can control, and help them see what is possible.
-
-That's Everyday Intelligence. And with the right partner, we can reach thousands more.
 
 *Full details — curriculum modules, budgets, delivery mechanics and the complete risk register — are in the full business plan, available on request.*
